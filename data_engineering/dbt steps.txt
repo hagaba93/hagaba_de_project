@@ -1,5 +1,6 @@
+cd dbt_project/hagaba_de_project
 
-cd agab_de_prjct/data_engineering
+cd data_engineering
 
 cd weather_transformations
 dbt debug

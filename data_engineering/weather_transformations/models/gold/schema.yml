@@ -1,0 +1,54 @@
+version: 2
+
+models:
+  - name: station_dim
+    description: Dimension table containing weather stations.
+
+    columns:
+      - name: station_id
+        description: Unique identifier for each weather station.
+        data_tests:
+          - unique
+          - not_null
+
+      - name: station_name
+        description: Name of the weather station.
+
+      - name: state
+        description: US state abbreviation.
+
+      - name: latitude
+        description: Latitude of the weather station.
+
+      - name: longitude
+        description: Longitude of the weather station.
+
+      - name: elevation_m
+        description: Station elevation in meters.
+
+  - name: weather_fact
+    description: Daily weather observations by station.
+
+    columns:
+      - name: station_id
+        data_tests:
+          - not_null
+          - relationships:
+              to: ref('station_dim')
+              field: station_id
+
+      - name: observation_date
+        data_tests:
+          - not_null
+
+      - name: temperature_f
+        description: Mean daily temperature in Fahrenheit.
+
+      - name: max_temperature_f
+        description: Maximum daily temperature in Fahrenheit.
+
+      - name: min_temperature_f
+        description: Minimum daily temperature in Fahrenheit.
+
+      - name: wind_speed_knots
+        description: Mean daily wind speed in knots.
