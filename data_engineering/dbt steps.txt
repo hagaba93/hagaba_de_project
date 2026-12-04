@@ -1,9 +1,14 @@
 cd dbt_project/hagaba_de_project
 
-cd data_engineering
 
-cd weather_transformations
+
+cd data_engineering/weather_transformations
 dbt debug
+
+# setting the dbt token
+read -rsp "Enter Databricks token: " DATABRICKS_TOKEN
+export DATABRICKS_TOKEN
+echo
 
 
 -- Opening the profile.yml 

@@ -26,7 +26,7 @@ echo "Uploading NOAA $YEAR data to S3..."
 
 aws s3 sync \
   "$TEMP_DIR/" \
-  "s3://$DEST_BUCKET/noaa-gsod/$YEAR/reload_v1/" \
+  "s3://$DEST_BUCKET/noaa-gsod/$YEAR/reload_v2/" \
   --only-show-errors
 
 echo "Upload completed successfully!"

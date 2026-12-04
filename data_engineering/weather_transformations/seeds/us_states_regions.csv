@@ -1,0 +1,51 @@
+region,State,ST
+Northeast,Connecticut,CT
+Northeast,Maine,ME
+Northeast,Massachusetts,MA
+Northeast,New Hampshire,NH
+Northeast,New Jersey,NJ
+Northeast,New York,NY
+Northeast,Pennsylvania,PA
+Northeast,Rhode Island,RI
+Northeast,Vermont,VT
+Midwest,Illinois,IL
+Midwest,Indiana,IN
+Midwest,Iowa,IA
+Midwest,Kansas,KS
+Midwest,Michigan,MI
+Midwest,Minnesota,MN
+Midwest,Missouri,MO
+Midwest,Nebraska,NE
+Midwest,North Dakota,ND
+Midwest,Ohio,OH
+Midwest,South Dakota,SD
+Midwest,Wisconsin,WI
+South,Alabama,AL
+South,Arkansas,AR
+South,Delaware,DE
+South,Florida,FL
+South,Georgia,GA
+South,Kentucky,KY
+South,Louisiana,LA
+South,Maryland,MD
+South,Mississippi,MS
+South,North Carolina,NC
+South,Oklahoma,OK
+South,South Carolina,SC
+South,Tennessee,TN
+South,Texas,TX
+South,Virginia,VA
+South,West Virginia,WV
+West,Alaska,AK
+West,Arizona,AZ
+West,California,CA
+West,Colorado,CO
+West,Hawaii,HI
+West,Idaho,ID
+West,Montana,MT
+West,Nevada,NV
+West,New Mexico,NM
+West,Oregon,OR
+West,Utah,UT
+West,Washington,WA
+West,Wyoming,WY

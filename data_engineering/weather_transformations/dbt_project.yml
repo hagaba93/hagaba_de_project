@@ -39,3 +39,13 @@ models:
     gold:
       +schema: gold
       +materialized: table
+
+seeds:
+  weather_transformations:
+    us_states_regions:
+      +schema: reference
+      +quote_columns: false
+      +column_types:
+        region: string
+        State: string
+        ST: string

@@ -29,16 +29,34 @@ WITH station_data AS (
 
     WHERE station_id IS NOT NULL
 
+),
+
+state_regions AS (
+
+    SELECT
+        TRIM(ST) AS state_code,
+        TRIM(State) AS state_name,
+        TRIM(region) AS region
+
+    FROM {{ ref('us_states_regions') }}
+
 )
 
 SELECT
-    station_id,
-    station_name,
-    state,
-    latitude,
-    longitude,
-    elevation_m
+    s.station_id,
+    s.station_name,
+    s.state,
+    r.state_name,
+    r.region,
+    s.latitude,
+    s.longitude,
+    s.elevation_m
 
-FROM station_data
+FROM station_data AS s
 
-WHERE row_num = 1
+LEFT JOIN state_regions AS r
+    ON UPPER(TRIM(s.state)) =
+       UPPER(r.state_code) 
+       WHERE s.row_num = 1
+
+
